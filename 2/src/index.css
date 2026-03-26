@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+h1{
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%,50%);
+  font-size: 50px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
